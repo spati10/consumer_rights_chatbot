@@ -1,0 +1,27 @@
+# Large local GGUF model files (hosted on Hugging Face Hub instead)
+models/*.gguf
+models/.cache/
+
+# Local runtime state, user PII, and logs
+logs/
+data/chroma_db/
+data/auth_store.json
+data/users.xlsx
+data/~$*.xlsx
+
+# Environment file (use .env.example as template)
+.env
+
+# Python / virtual environments / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

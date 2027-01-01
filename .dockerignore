@@ -1,0 +1,20 @@
+# Exclude large local model files (downloaded during Docker build)
+models/*.gguf
+models/.cache/
+
+# Exclude local runtime data, caches, and logs
+logs/
+data/chroma_db/
+data/auth_store.json
+data/users.xlsx
+data/~$*.xlsx
+
+# Python / editor / git artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.git/
+.gitignore
+.vscode/
+.DS_Store
